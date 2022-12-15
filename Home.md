@@ -4,7 +4,7 @@
 
 [Metabook Live]()
 
-* [Feature List](Feature List)
+* [Feature List](Feature-List)
 * Schema
 * Sample State
 * Frontend Routes
