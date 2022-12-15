@@ -9,6 +9,12 @@
 
 ### 3. Posts (01/03/2023)
    + Logged in users can create posts
+   + comment on posts
+   + like a post
 
+### 4. Friending (01/05/2023)
+   + Users logged in can send friend requests to other users
+   + User can have multiple friends
+   + User can remove a friend 
 
-### 7. Production README (1/13/2023, 0.5 days)
+### 5. Production README (1/13/2023, 0.5 days)
