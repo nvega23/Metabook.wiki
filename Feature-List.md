@@ -12,7 +12,12 @@
    + comment on posts
    + like a post
 
-### 4. Friending (01/05/2023)
+### 4. Comments(01/05/2023)
+   + Logged in user can make comments
+   + User can remove comments
+   + User can edit comments
+
+### 5. Friending (01/10/2023)
    + Users logged in can send friend requests to other users
    + User can have multiple friends
    + User can remove a friend 
