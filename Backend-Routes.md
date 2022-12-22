@@ -4,24 +4,24 @@
 
 # API Endpoints
 
-# `Users`
+### `Users`
    * `GET /api/users`
    * `GET /api/users/:id`
    * `POST /api/users`
    * `PATCH /api/users/:id`
 
-# `Sessions`
+### `Sessions`
    * `POST /api/session`
    * `DELETE /api/session`
-# `Posts`
+### `Posts`
    * `GET /api/posts/`
    * `GET /api/posts/:id`
    * `POST /api/posts`
    * `PATCH /api/posts/:id`
    * `DELETE /api/posts/:id`
-# `Friends`
+### `Friends`
    * `POST /api/friends`
    * `DELETE /api/friends/:id`
-# `Likes`
+### `Likes`
    * `POST /api/likes`
    * `DELETE /api/likes/:id`
