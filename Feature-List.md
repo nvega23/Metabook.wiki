@@ -1,5 +1,7 @@
 # Feature List
 
+### Metabook is a clone of `facebook` aimed to display a profile, newsfeed, and a friend functionality
+
 ### 1. Hosting
 
 ### 2. User Auth(12/23/2022, 2 days)
