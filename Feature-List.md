@@ -17,9 +17,13 @@
    + User can remove comments
    + User can edit comments
 
-### 5. Friending (01/10/2023)
+### 5. Likes(01/0702023)
+   + Logged in users can like posts and comments
+   + logged in users can unlike a post or a comment
+
+### 6. Friending (01/10/2023)
    + Users logged in can send friend requests to other users
    + User can have multiple friends
    + User can remove a friend 
 
-### 5. Production README (1/13/2023, 0.5 days)
+### 7. Production README (1/13/2023, 0.5 days)
