@@ -17,7 +17,7 @@
    + User can remove comments
    + User can edit comments
 
-### 5. Likes(01/0702023)
+### 5. Likes(01/07/2023)
    + Logged in users can like posts and comments
    + logged in users can unlike a post or a comment
 
