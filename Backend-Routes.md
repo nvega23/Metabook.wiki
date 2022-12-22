@@ -1,3 +1,9 @@
+# HTML
+   * GET `/ StaticPagesController#root`
+
+
+# API Endpoints
+
 # `Users`
    * `GET /api/users`
    * `GET /api/users/:id`
