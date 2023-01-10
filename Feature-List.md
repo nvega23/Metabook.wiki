@@ -7,12 +7,11 @@
 ### 2. User Auth(12/23/2022, 2 days)
    + User can sign up, sign, in, log out
    + Users can use a demo login to try the site
-   + User can't use certain features without logging in
 
 ### 3. Posts (01/03/2023)
    + Logged in users can create posts
-   + comment on posts
-   + like a post
+   + Logged in users can edit a post
+   + Logged in users can delete a post
 
 ### 4. Comments(01/05/2023)
    + Logged in user can make comments
